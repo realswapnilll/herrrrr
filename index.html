@@ -239,6 +239,38 @@
     .spotify-link:hover { color: var(--olive); border-color: var(--olive); }
     .spotify-mark { font: 26px var(--serif); }
 
+
+    /* Small botanical details: drawn in the page's own ink and muted berry tones. */
+    .masthead-note { display: inline-flex; align-items: center; gap: 9px; }
+    .masthead-flower { width: 25px; height: 29px; flex: 0 0 auto; }
+    .flower-sprig { display: block; width: 100%; height: auto; overflow: visible; }
+    .flower-stem { color: var(--olive); }
+    .flower-petal { color: var(--berry); }
+    .flower-center { fill: var(--berry); stroke: none; }
+    .hero-main { position: relative; }
+    .hero-flower {
+      position: absolute;
+      right: 3%;
+      bottom: -105px;
+      width: 112px;
+      opacity: .78;
+      transform: rotate(7deg);
+      pointer-events: none;
+    }
+    .letter-flower { width: 75px; margin: 28px 0 0 19px; opacity: .82; }
+    .poem-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 106px;
+      margin: 0 auto 31px;
+    }
+    .poem-divider span { width: 25px; height: 1px; background: var(--rule); }
+    .poem-divider svg { width: 38px; height: 38px; overflow: visible; }
+    .closing { position: relative; }
+    .closing-flower { width: 100px; margin: 30px 0 0 auto; opacity: .72; }
+
     .closing { padding: 100px 0 80px; }
     .closing-rule { width: 44px; height: 1px; margin-bottom: 27px; background: var(--berry); }
     .closing p {
@@ -261,6 +293,9 @@
       .hero h1 { font-size: clamp(75px, 16vw, 112px); }
       .hero h1 .second-line { margin-left: .2em; }
       .hero-intro { margin: 32px 0 22px .2em; }
+      .hero-flower { display: none; }
+      .masthead-flower { width: 22px; height: 26px; }
+      .letter-flower { width: 58px; margin: 18px 0 0 8px; }
       .open-note { margin-left: .2em; }
       .oh-mark {
         width: auto;
@@ -278,6 +313,7 @@
       .music { grid-template-columns: 1fr; gap: 21px; }
       .spotify-link { justify-self: start; }
       .closing { padding: 76px 0 65px; }
+      .closing-flower { width: 76px; margin-top: 23px; }
     }
     @media (max-width: 390px) {
       .page { width: calc(100% - 32px); }
@@ -297,7 +333,15 @@
 <body>
   <main class="page">
     <header class="masthead">
-      <span>a small thing for aditi</span>
+      <span class="masthead-note">
+        <svg class="masthead-flower" viewBox="0 0 34 38" aria-hidden="true" focusable="false">
+          <path d="M17 36 C16 26 18 18 19 10 M17 27 C11 27 8 23 7 18 C13 18 16 21 17 27Z" fill="none" stroke="var(--olive)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="none" stroke="var(--berry)" stroke-width="1.1">
+            <ellipse cx="19" cy="7" rx="2.5" ry="4"/><ellipse cx="23" cy="10" rx="2.5" ry="4" transform="rotate(70 23 10)"/><ellipse cx="21" cy="15" rx="2.5" ry="4" transform="rotate(145 21 15)"/><ellipse cx="16" cy="14" rx="2.5" ry="4" transform="rotate(215 16 14)"/><ellipse cx="14" cy="9" rx="2.5" ry="4" transform="rotate(290 14 9)"/><circle cx="19" cy="10" r="1.5" fill="var(--berry)" stroke="none"/>
+          </g>
+        </svg>
+        a small thing for aditi
+      </span>
       <span>31 december 2026</span>
     </header>
 
@@ -309,6 +353,34 @@
         </h1>
         <p class="hero-intro">I wanted to make you something before the year ended. Nothing you need to reply to straight away. Just a few things I didn't want to leave unsaid.</p>
         <button class="open-note" id="openNote" type="button" aria-expanded="false" aria-controls="contents">read the rest</button>
+        <div class="hero-flower"><svg class="flower-sprig" viewBox="0 0 120 160" aria-hidden="true" focusable="false">
+  <g class="flower-stem" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 153 C52 126 59 102 72 79 C83 59 91 43 89 25"/>
+    <path d="M58 127 C42 127 31 117 26 103 C42 101 53 110 58 127Z"/>
+    <path d="M65 106 C83 108 96 100 103 86 C85 83 72 92 65 106Z"/>
+    <path d="M70 81 C55 80 46 70 44 57 C59 58 68 66 70 81Z"/>
+    <path d="M81 61 C96 62 106 54 111 42 C96 39 85 47 81 61Z"/>
+    <path d="M55 153 C45 143 37 137 26 135"/>
+  </g>
+  <g class="flower-petal" fill="none" stroke="currentColor" stroke-width="1.25">
+    <g transform="translate(89 25)">
+      <ellipse cx="0" cy="-8" rx="4.2" ry="7"/>
+      <ellipse cx="7.6" cy="-2.5" rx="4.2" ry="7" transform="rotate(65 7.6 -2.5)"/>
+      <ellipse cx="4.8" cy="6.5" rx="4.2" ry="7" transform="rotate(140 4.8 6.5)"/>
+      <ellipse cx="-5" cy="6" rx="4.2" ry="7" transform="rotate(215 -5 6)"/>
+      <ellipse cx="-7.6" cy="-2.5" rx="4.2" ry="7" transform="rotate(285 -7.6 -2.5)"/>
+      <circle class="flower-center" cx="0" cy="0" r="2.5"/>
+    </g>
+    <g transform="translate(43 56) scale(.72)">
+      <ellipse cx="0" cy="-7" rx="3.7" ry="6"/>
+      <ellipse cx="7" cy="-2" rx="3.7" ry="6" transform="rotate(65 7 -2)"/>
+      <ellipse cx="4" cy="6" rx="3.7" ry="6" transform="rotate(140 4 6)"/>
+      <ellipse cx="-5" cy="5" rx="3.7" ry="6" transform="rotate(215 -5 5)"/>
+      <ellipse cx="-7" cy="-2" rx="3.7" ry="6" transform="rotate(285 -7 -2)"/>
+      <circle class="flower-center" cx="0" cy="0" r="2.5"/>
+    </g>
+  </g>
+</svg></div>
       </div>
       <aside class="oh-mark" aria-label="A little reminder of how we met">
         <small>still probably the least impressive reply to a hello</small>
@@ -329,7 +401,34 @@
       <section class="section" id="note">
         <h2 class="section-title">anyway, here's what i wanted to say.</h2>
         <article class="letter-layout">
-          <div class="letter-aside">a note for you<span>31.12.2026</span></div>
+          <div class="letter-aside">a note for you<span>31.12.2026</span><div class="letter-flower"><svg class="flower-sprig" viewBox="0 0 120 160" aria-hidden="true" focusable="false">
+  <g class="flower-stem" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 153 C52 126 59 102 72 79 C83 59 91 43 89 25"/>
+    <path d="M58 127 C42 127 31 117 26 103 C42 101 53 110 58 127Z"/>
+    <path d="M65 106 C83 108 96 100 103 86 C85 83 72 92 65 106Z"/>
+    <path d="M70 81 C55 80 46 70 44 57 C59 58 68 66 70 81Z"/>
+    <path d="M81 61 C96 62 106 54 111 42 C96 39 85 47 81 61Z"/>
+    <path d="M55 153 C45 143 37 137 26 135"/>
+  </g>
+  <g class="flower-petal" fill="none" stroke="currentColor" stroke-width="1.25">
+    <g transform="translate(89 25)">
+      <ellipse cx="0" cy="-8" rx="4.2" ry="7"/>
+      <ellipse cx="7.6" cy="-2.5" rx="4.2" ry="7" transform="rotate(65 7.6 -2.5)"/>
+      <ellipse cx="4.8" cy="6.5" rx="4.2" ry="7" transform="rotate(140 4.8 6.5)"/>
+      <ellipse cx="-5" cy="6" rx="4.2" ry="7" transform="rotate(215 -5 6)"/>
+      <ellipse cx="-7.6" cy="-2.5" rx="4.2" ry="7" transform="rotate(285 -7.6 -2.5)"/>
+      <circle class="flower-center" cx="0" cy="0" r="2.5"/>
+    </g>
+    <g transform="translate(43 56) scale(.72)">
+      <ellipse cx="0" cy="-7" rx="3.7" ry="6"/>
+      <ellipse cx="7" cy="-2" rx="3.7" ry="6" transform="rotate(65 7 -2)"/>
+      <ellipse cx="4" cy="6" rx="3.7" ry="6" transform="rotate(140 4 6)"/>
+      <ellipse cx="-5" cy="5" rx="3.7" ry="6" transform="rotate(215 -5 5)"/>
+      <ellipse cx="-7" cy="-2" rx="3.7" ry="6" transform="rotate(285 -7 -2)"/>
+      <circle class="flower-center" cx="0" cy="0" r="2.5"/>
+    </g>
+  </g>
+</svg></div></div>
           <div class="letter-body">
             <p class="salutation">hey aditi,</p>
             <p>ive been thinking about how we became friends and i still find it funny that you introduced yourself with a hello im aditi and all i could come up with was an oh 😭 i really did give you very little to work with, but im so glad you decided to carry that conversation on, because who knew that such a small interaction would turn into a friendship i would come to value this much</p>
@@ -355,7 +454,25 @@
 
       <section class="section poem-section" id="poem">
         <h2>the way i see you.</h2>
-        <div class="poem-rule"></div>
+        <div class="poem-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 54 42" focusable="false">
+            <g fill="none" stroke="var(--olive)" stroke-width="1.2" stroke-linecap="round">
+              <path d="M27 37 C25 27 27 17 27 7"/>
+              <path d="M26 26 C18 26 13 22 11 16 C19 16 24 20 26 26Z"/>
+              <path d="M28 21 C36 21 41 17 43 11 C35 11 30 15 28 21Z"/>
+            </g>
+            <g fill="none" stroke="var(--berry)" stroke-width="1.1">
+              <ellipse cx="27" cy="7" rx="3" ry="5"/>
+              <ellipse cx="32" cy="11" rx="3" ry="5" transform="rotate(70 32 11)"/>
+              <ellipse cx="30" cy="17" rx="3" ry="5" transform="rotate(145 30 17)"/>
+              <ellipse cx="24" cy="17" rx="3" ry="5" transform="rotate(215 24 17)"/>
+              <ellipse cx="22" cy="11" rx="3" ry="5" transform="rotate(290 22 11)"/>
+              <circle cx="27" cy="12" r="1.8" fill="var(--berry)" stroke="none"/>
+            </g>
+          </svg>
+          <span></span>
+        </div>
         <div class="poem">
           <div class="poem-stanza">
             <p>i wonder what goes on in that head of yours</p>
@@ -430,6 +547,34 @@
         <div class="closing-rule"></div>
         <p>Happy New Year, Aditi. I'm glad you said hello. Here's to another year of random conversations, unexpected laughs, and hopefully a slightly better response than “oh”.</p>
         <div class="footer">made by swap · 31 december 2026</div>
+        <div class="closing-flower"><svg class="flower-sprig" viewBox="0 0 120 160" aria-hidden="true" focusable="false">
+  <g class="flower-stem" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 153 C52 126 59 102 72 79 C83 59 91 43 89 25"/>
+    <path d="M58 127 C42 127 31 117 26 103 C42 101 53 110 58 127Z"/>
+    <path d="M65 106 C83 108 96 100 103 86 C85 83 72 92 65 106Z"/>
+    <path d="M70 81 C55 80 46 70 44 57 C59 58 68 66 70 81Z"/>
+    <path d="M81 61 C96 62 106 54 111 42 C96 39 85 47 81 61Z"/>
+    <path d="M55 153 C45 143 37 137 26 135"/>
+  </g>
+  <g class="flower-petal" fill="none" stroke="currentColor" stroke-width="1.25">
+    <g transform="translate(89 25)">
+      <ellipse cx="0" cy="-8" rx="4.2" ry="7"/>
+      <ellipse cx="7.6" cy="-2.5" rx="4.2" ry="7" transform="rotate(65 7.6 -2.5)"/>
+      <ellipse cx="4.8" cy="6.5" rx="4.2" ry="7" transform="rotate(140 4.8 6.5)"/>
+      <ellipse cx="-5" cy="6" rx="4.2" ry="7" transform="rotate(215 -5 6)"/>
+      <ellipse cx="-7.6" cy="-2.5" rx="4.2" ry="7" transform="rotate(285 -7.6 -2.5)"/>
+      <circle class="flower-center" cx="0" cy="0" r="2.5"/>
+    </g>
+    <g transform="translate(43 56) scale(.72)">
+      <ellipse cx="0" cy="-7" rx="3.7" ry="6"/>
+      <ellipse cx="7" cy="-2" rx="3.7" ry="6" transform="rotate(65 7 -2)"/>
+      <ellipse cx="4" cy="6" rx="3.7" ry="6" transform="rotate(140 4 6)"/>
+      <ellipse cx="-5" cy="5" rx="3.7" ry="6" transform="rotate(215 -5 5)"/>
+      <ellipse cx="-7" cy="-2" rx="3.7" ry="6" transform="rotate(285 -7 -2)"/>
+      <circle class="flower-center" cx="0" cy="0" r="2.5"/>
+    </g>
+  </g>
+</svg></div>
       </footer>
     </div>
   </main>
