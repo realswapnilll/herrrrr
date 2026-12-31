@@ -191,12 +191,15 @@
     }
     .poem-rule { width: 42px; height: 1px; margin: 0 auto 31px; background: var(--berry); }
     .poem {
+      width: min(720px, 100%);
+      margin: 0 auto;
       color: var(--ink);
-      font: 400 clamp(22px, 3.1vw, 30px)/1.55 var(--serif);
+      text-align: left;
+      font: 400 clamp(20px, 2.45vw, 26px)/1.58 var(--serif);
     }
+    .poem-stanza + .poem-stanza { margin-top: 25px; }
     .poem p { margin: 0; }
-    .poem-gap { height: 20px; }
-    .poem-credit { margin-top: 30px; color: var(--olive); font-size: 11px; }
+    .poem-credit { margin-top: 34px; color: var(--olive); font-size: 11px; text-align: center; }
 
     .party-layout {
       display: grid;
@@ -282,7 +285,8 @@
       .hero h1 { font-size: 72px; }
       .section { padding: 65px 0; }
       .party-copy { padding-left: 17px; }
-      .poem { font-size: 21px; }
+      .poem { font-size: 20px; line-height: 1.58; }
+      .poem-stanza + .poem-stanza { margin-top: 21px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -328,13 +332,12 @@
           <div class="letter-aside">a note for you<span>31.12.2026</span></div>
           <div class="letter-body">
             <p class="salutation">hey aditi,</p>
-            <p>I keep thinking about how we became friends. You said hello and I answered with an “oh”. I really did give you very little to work with. I don't know what you expected me to say, but I'm glad you carried the conversation on anyway. It's funny how something that small can turn into someone you end up talking to most days.</p>
-            <p>At some point, talking to you stopped feeling like just getting to know someone and became one of the parts of my day I look forward to. I like our random conversations, the sudden laughs, and the way a conversation can go from something completely unserious to something you have actually been thinking about for a while. It never had to be anything elaborate. I just like talking to you.</p>
-            <p>I know sometimes there is a lot going on in your head and putting it into words isn't easy. You don't have to figure out the perfect way to explain something before telling me. You can take your time, change what you meant halfway through, or just say that you don't know how to explain it yet. I'm not expecting you to have everything sorted out before you talk to me.</p>
-            <p>And I haven't forgotten you saying you feel blessed to have a friend like me. I hope you know I felt the same reading that. You also keep telling me I care way too much. Maybe I do, but it's not something you need to feel bad about or repay. You're my friend, and I care. That's really it. You don't have to be cheerful every time we talk, and you don't have to apologise for having a difficult day.</p>
-            <p>I hope the new year brings you more days that feel easy, more reasons to laugh out of nowhere, and more moments where you don't feel like you have to explain every little thing. I hope the things that have been weighing on you get a little lighter too. And I hope we keep finding things to talk about, even when neither of us has anything particularly interesting to report.</p>
-            <p>I didn't want the year to end with just a forwarded greeting and a couple of emojis. So, thank you for saying hello, for putting up with my very awkward response, and for becoming someone I'm genuinely glad I met this year. Here's to more conversations in 2027. I'll try to bring a better opening line next time.</p>
-            <p class="signoff">swap</p>
+            <p>ive been thinking about how we became friends and i still find it funny that you introduced yourself with a hello im aditi and all i could come up with was an oh 😭 i really did give you very little to work with, but im so glad you decided to carry that conversation on, because who knew that such a small interaction would turn into a friendship i would come to value this much</p>
+            <p>at some point talking to you became one of the parts of my day i genuinely look forward to, i love our random conversations, the stupid little things we laugh about and how we can go from being absolute idiots to having the most meaningful conversations, i dont think you realise how much i enjoy having you around</p>
+            <p>something i really appreciate about you is how you make people feel included, you have this way of making someone feel like they belong without making a big deal out of it, and i hope you realise how much that means, because not everyone knows how to make people feel that welcome, you do it in a way that feels so natural and i hope the world gives you back even a little of the warmth you give to the people around you</p>
+            <p>for this year i wish you a little less sadness, a little less overthinking and definitely a little less crashing out 😭 i hope you have more days where you laugh until your stomach hurts, more moments that make you genuinely excited and fewer days where your own thoughts become too much to deal with, and whenever things do get difficult i hope you remember that you dont have to deal with everything on your own</p>
+            <p>i also hope you become a little gentler with yourself, you are allowed to have bad days, to be confused, to not have the right words and to figure things out at your own pace, you spend so much time making sure other people feel included and i hope you never have to question whether you belong or whether you matter just as much</p>
+            <p>thank you for being the person you are, for saying hello that day and for somehow turning my very unpromising oh into all of this, im genuinely so glad i got to know you and i hope we have countless more memories, conversations and ridiculous moments together, heres to 2027 being kinder to you and to us making the most of it, loads of love adi</p>
           </div>
         </article>
       </section>
@@ -351,16 +354,51 @@
       </section>
 
       <section class="section poem-section" id="poem">
-        <h2>for your big brown eyes.</h2>
+        <h2>the way i see you.</h2>
         <div class="poem-rule"></div>
         <div class="poem">
-          <p>When I look into your big brown eyes</p>
-          <p>i  find a little world where all my worries die</p>
-          <p>A little overthinking a laugh that comes out of the blue</p>
-          <p>And all those words you struggle to put into view</p>
-          <div class="poem-gap"></div>
-          <p>And if the world forgets to treat you kind</p>
-          <p>i'll remind you theres a little sunshine in my mind</p>
+          <div class="poem-stanza">
+            <p>i wonder what goes on in that head of yours</p>
+            <p>the little arguments you have with yourself</p>
+            <p>the thoughts you pick apart at midnight</p>
+            <p>the things you feel but never quite tell</p>
+          </div>
+          <div class="poem-stanza">
+            <p>you have this way of making a passing thought</p>
+            <p>sound like something worth sitting with</p>
+            <p>and sometimes i wish you could hear yourself</p>
+            <p>the way i do when you speak of things you love</p>
+          </div>
+          <div class="poem-stanza">
+            <p>ive seen you struggle to find the right words</p>
+            <p>then say something that stays with me for days</p>
+            <p>youll probably forget you ever said it</p>
+            <p>while ill remember it in the strangest ways</p>
+          </div>
+          <div class="poem-stanza">
+            <p>and adi i hope you dont spend your whole life</p>
+            <p>trying to become someone easier to understand</p>
+            <p>theres nothing wrong with being a little complicated</p>
+            <p>with having a head full of things you cant quite command</p>
+          </div>
+          <div class="poem-stanza">
+            <p>you dont have to turn every feeling into an answer</p>
+            <p>or apologise for the days you arent quite yourself</p>
+            <p>you can leave some things unfinished</p>
+            <p>you can be a work in progress without calling yourself one</p>
+          </div>
+          <div class="poem-stanza">
+            <p>i know i make fun of you more than i should</p>
+            <p>and probably wont stop anytime soon</p>
+            <p>but somewhere between all the nonsense we talk about</p>
+            <p>ive grown rather fond of having you around</p>
+          </div>
+          <div class="poem-stanza">
+            <p>and if theres one thing i wish you could borrow from me</p>
+            <p>its the way i see you when you cant see yourself</p>
+            <p>not some perfect version youve got to live up to</p>
+            <p>just you adi and i wouldnt trade that for anything else</p>
+          </div>
         </div>
         <div class="poem-credit">for aditi · from swap</div>
       </section>
